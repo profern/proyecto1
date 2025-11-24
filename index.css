@@ -1,0 +1,41 @@
+body {font-family: sans-serif; background-color:darkred; font-size: 14px;}
+h1,h2{color: green; text-align: center; font-family: monospace;}
+a {text-decoration: none;}
+label {color: maroon; display:block; padding:5px;}
+p{ font-family:monospace; font-size:20px; color:white; }
+.c{text-align: center; color:royalblue;margin-top: 30px}
+.itemsMenu{ padding: 1px Оpx;
+font: bold 16px Verdana, sans-sent; margin-left:30px }
+
+.itemsMenu li {list-style: none; display: inline;}
+
+.itemsMenu li a { padding: 1px 1em; border: 1px solid #778; 
+border-bottom: none; 
+background:gray; color:lawngrey; text-decoration: none; border-radius: 50px}
+
+.itemsMenu li a:link { color:white; }
+.itemsMenu li a:hover {color: darkgreen; background:; border-color: #227; }
+.itensMenu li a #actual {background:#AAE;}
+
+.num1{display: flex;margin-left: 100px;}
+.num11{display: flex; margin-left:20px; text-align:justify;  }
+.num2{text-align:justify;width: 600px;margin-right: 10px}
+.num3{text-align: right;margin-top: 30px; padding: 5px;margin-left: 100px}
+.num7{text-align: right;margin-top: 100px; padding: 5px;margin-left: 100px}
+.num9{text-align: left;margin-top: 100px; padding: 5px;margin-right: 100px}
+.num23{text-align:center;margin-top:60px; padding: px;margin-left: 50px}
+.num22{margin-left:60px; }
+.num24{text-align: center;margin-top: 20px; margin-left: 50px}
+.num25{text-align: justify; margin-right: 60px}
+.num12{text-align:justify;width: 600px;margin-right: 20px;margin-top: 0px}
+
+
+.pa{ text-align:justify; margin-left:60px; margin-right:60px }
+.img1{margin-left:400px; margin-top: 15px}
+.img6{margin-left:450px; margin-top: 15px}
+.img61{margin-left:400px; margin-top: 15px}
+.for{color: blue; text-align: center; font-family: monospace;}
+.pie{ text-align:center; background:green;padding:5px }
+.bot{padding: 5px; color:lawngrey; text-decoration: none; border-radius: 50px;
+	font-family: monospace; margin-right: 10px}
+.bot:hover {background: gray;}	
